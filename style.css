@@ -1,0 +1,24 @@
+body{
+    background-color:lightblue;
+}
+
+header{
+    border-left: 3px solid darkblue;
+    background-color: lightblue;
+    box-shadow: 3px 3px 5px;
+    padding-left: 5px;
+}
+
+footer{
+    border-left: 3px solid darkblue;
+    box-shadow: 3px 3px 5px;
+    padding-left: 5px;
+}
+
+h1{
+    text-shadow: 2px 2px 5px cyan;
+}
+
+#mule1{
+    border: 3px solid darkblue;
+}

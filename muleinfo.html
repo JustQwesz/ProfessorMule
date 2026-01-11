@@ -1,0 +1,48 @@
+
+<!-- A fun little video on national mule day -->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel = "icon" type = "image/png" href = "ColbyLogo.png">
+        <title> More About Me </title>
+        <link rel = "stylesheet" href = "style.css">
+    </head>
+    <body>
+        <header>
+            <h1> Professor Mule </h1>
+            <a href = "index.html"> Main |</a>   
+            <a href = "mule160.html"> Mule 160 |</a>
+            <a href = "mule338.html"> Mule 338 |</a>
+            <a href = "officehour.html"> Office Hour |</a>
+            <a href = "muleinfo.html"> About Mules </a>
+            <br>
+        </header>
+        <h3> More About Mules </h3>
+        <video width = "1000px" controls>
+            <source src = "NationMuleDay.mp4">
+        </video> 
+        <br>
+        <h3> Quick Quiz, Is This the Sound of a Mule? </h3>
+        <audio controls loop>
+            <source src = "donkey.mp3" >
+        </audio>
+        <br>
+        <button onclick = "showAnswer()" style = "font-size:14px;"> Find Answer </button>
+        <p id = "answer"></p>
+        <script>
+            function showAnswer(){
+                document.getElementById("answer").innerHTML = "No, it is actually the sound of a donkey.";
+            }
+        </script>
+    </body>
+
+    <footer>
+            <br>
+            Author: Qwesz Romanov <br>
+            &copy; copyright reserverd <br>
+            <a href = "muleinfo.html">
+            Learn More About Mules
+            </a>
+    </footer>
+</html>
